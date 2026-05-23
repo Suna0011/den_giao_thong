@@ -1,0 +1,25 @@
+# Video uploads
+ai/uploads/
+
+# Model weights (tải lại bằng: pip install ultralytics rồi python -c "from ultralytics import YOLO; YOLO('yolov8n.pt')")
+ai/yolov8n.pt
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+venv/
+env/
+.venv/
+
+# Logs
+ai/server_out.txt
+ai/server_err.txt
+
+# OS
+.DS_Store
+Thumbs.db
